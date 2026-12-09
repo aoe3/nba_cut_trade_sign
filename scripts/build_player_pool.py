@@ -1896,57 +1896,54 @@ def load_or_build_espn_lookup(
     cache_path: str,
 ) -> Dict[str, Dict[str, Any]]:
     cached_mapping: Dict[str, Dict[str, Any]] = {}
+
     if os.path.exists(cache_path):
         try:
             with open(cache_path, "r", encoding="utf-8") as f:
                 cached_mapping = json.load(f)
             print(f"Loaded existing ESPN cache from {cache_path}")
-        except Exception:
+        except Exception as exc:
+            print(f"Warning: could not load ESPN cache: {exc}")
             cached_mapping = {}
 
     session = requests.Session()
     session.headers.update(JSON_HEADERS)
 
-    invalid_cached_norms: Set[str] = set()
-    for name in player_names:
-        norm = normalize_name(name)
-        cached_entry = cached_mapping.get(norm)
-        if cached_entry is None:
-            continue
-
-        cached_headshot_url = str(cached_entry.get("headshotUrl") or "").strip()
-        if not cached_headshot_url:
-            invalid_cached_norms.add(norm)
-            continue
-
-        if not validate_headshot_url(session, cached_headshot_url):
-            invalid_cached_norms.add(norm)
-
-    for norm in invalid_cached_norms:
-        cached_mapping.pop(norm, None)
-
     missing_names = [
         name for name in player_names
-        if normalize_name(name) not in cached_mapping
+        if not cached_mapping.get(
+            normalize_name(name), {}
+        ).get("headshotUrl")
     ]
 
     espn_index: Dict[str, Dict[str, Any]] = {}
+
     if missing_names:
-        espn_index = fetch_espn_athlete_index(session)
+        print(f"Looking up {len(missing_names)} uncached ESPN players...")
+        try:
+            espn_index = fetch_espn_athlete_index(session)
+        except requests.exceptions.RequestException as exc:
+            print(f"Warning: ESPN lookup unavailable: {exc}")
+            print("Continuing with existing ESPN headshot cache.")
 
     for name in missing_names:
         norm = normalize_name(name)
         match = choose_best_espn_match(name, espn_index)
+
         if match is None:
             continue
 
-        resolved_headshot_url = resolve_valid_headshot_url(
-            session=session,
-            athlete_id=str(match["espnId"]),
-            candidate_url=match.get("headshotCandidateUrl"),
-        )
+        try:
+            resolved_headshot_url = resolve_valid_headshot_url(
+                session=session,
+                athlete_id=str(match["espnId"]),
+                candidate_url=match.get("headshotCandidateUrl"),
+            )
+        except requests.exceptions.RequestException as exc:
+            print(f"Warning: headshot lookup failed for {name}: {exc}")
+            continue
+
         if not resolved_headshot_url:
-            cached_mapping.pop(norm, None)
             continue
 
         cached_mapping[norm] = {
@@ -1958,11 +1955,22 @@ def load_or_build_espn_lookup(
         }
 
     ensure_parent_dir(cache_path)
+
     with open(cache_path, "w", encoding="utf-8") as f:
         json.dump(cached_mapping, f, indent=2, sort_keys=True)
 
-    matched = sum(1 for name in player_names if normalize_name(name) in cached_mapping)
-    print(f"Cached ESPN matches for {matched}/{len(player_names)} players at {cache_path}")
+    matched = sum(
+        1 for name in player_names
+        if cached_mapping.get(
+            normalize_name(name), {}
+        ).get("headshotUrl")
+    )
+
+    print(
+        f"Cached ESPN matches for {matched}/{len(player_names)} "
+        f"players at {cache_path}"
+    )
+
     return cached_mapping
 
 

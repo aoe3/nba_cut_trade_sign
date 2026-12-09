@@ -29,10 +29,10 @@ echo "Removing old temp output if present..."
 rm -f "$TMP_PATH"
 
 echo "Running builder..."
-python3 scripts/build_player_pool.py "$TMP_PATH"
+"$REPO_DIR/.venv/bin/python3" scripts/build_player_pool.py "$TMP_PATH"
 
 echo "Validating JSON output..."
-python3 - <<'PY'
+"$REPO_DIR/.venv/bin/python3" - <<'PY'
 import json
 from pathlib import Path
 
