@@ -72,6 +72,13 @@
     "normalizedInputName": "ace bailey",
     "similarity": 1.0
   },
+  "aday mara": {
+    "athleteApiRef": null,
+    "espnId": "5174983",
+    "espnName": "Aday Mara",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5174983.png",
+    "inputName": "Aday Mara"
+  },
   "adem bona": {
     "athleteApiRef": null,
     "espnId": "5105637",
@@ -93,6 +100,13 @@
     "normalizedEspnName": "adou thiero",
     "normalizedInputName": "adou thiero",
     "similarity": 1.0
+  },
+  "aj dybantsa": {
+    "athleteApiRef": null,
+    "espnId": "5142718",
+    "espnName": "AJ Dybantsa",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5142718.png",
+    "inputName": "AJ Dybantsa"
   },
   "aj johnson": {
     "athleteApiRef": null,
@@ -138,6 +152,13 @@
     "normalizedInputName": "alex caruso",
     "similarity": 1.0
   },
+  "alex karaban": {
+    "athleteApiRef": null,
+    "espnId": "4917149",
+    "espnName": "Alex Karaban",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4917149.png",
+    "inputName": "Alex Karaban"
+  },
   "alex morales": {
     "athleteApiRef": null,
     "espnId": "4593034",
@@ -163,6 +184,13 @@
     "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4702656.png",
     "inputName": "Alijah Martin"
   },
+  "allen graves": {
+    "athleteApiRef": null,
+    "espnId": "5149115",
+    "espnName": "Allen Graves",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5149115.png",
+    "inputName": "Allen Graves"
+  },
   "alperen sengun": {
     "athleteApiRef": null,
     "espnId": "4871144",
@@ -173,6 +201,13 @@
     "normalizedEspnName": "alperen sengun",
     "normalizedInputName": "alperen sengun",
     "similarity": 1.0
+  },
+  "alpha diallo": {
+    "athleteApiRef": null,
+    "espnId": "4065813",
+    "espnName": "Alpha Diallo",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4065813.png",
+    "inputName": "Alpha Diallo"
   },
   "amari williams": {
     "athleteApiRef": null,
@@ -368,6 +403,13 @@
     "normalizedInputName": "ayo dosunmu",
     "similarity": 1.0
   },
+  "baba miller": {
+    "athleteApiRef": null,
+    "espnId": "5075626",
+    "espnName": "Baba Miller",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5075626.png",
+    "inputName": "Baba Miller"
+  },
   "bam adebayo": {
     "athleteApiRef": null,
     "espnId": "4066261",
@@ -422,6 +464,13 @@
     "normalizedEspnName": "bennedict mathurin",
     "normalizedInputName": "bennedict mathurin",
     "similarity": 1.0
+  },
+  "bennett stirtz": {
+    "athleteApiRef": null,
+    "espnId": "5241364",
+    "espnName": "Bennett Stirtz",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5241364.png",
+    "inputName": "Bennett Stirtz"
   },
   "bilal coulibaly": {
     "athleteApiRef": null,
@@ -492,6 +541,13 @@
     "normalizedInputName": "bogdan bogdanovic",
     "similarity": 1.0
   },
+  "bogoljub markovic": {
+    "athleteApiRef": null,
+    "espnId": "5214989",
+    "espnName": "Bogoljub Markovic",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5214989.png",
+    "inputName": "Bogoljub Markovic"
+  },
   "bones hyland": {
     "athleteApiRef": null,
     "espnId": "4592492",
@@ -502,6 +558,13 @@
     "normalizedEspnName": "bones hyland",
     "normalizedInputName": "bones hyland",
     "similarity": 1.0
+  },
+  "braden smith": {
+    "athleteApiRef": null,
+    "espnId": "5105854",
+    "espnName": "Braden Smith",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5105854.png",
+    "inputName": "Braden Smith"
   },
   "bradley beal": {
     "athleteApiRef": null,
@@ -576,6 +639,13 @@
     "normalizedInputName": "brandon williams",
     "similarity": 1.0
   },
+  "brayden burries": {
+    "athleteApiRef": null,
+    "espnId": "5082206",
+    "espnName": "Brayden Burries",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5082206.png",
+    "inputName": "Brayden Burries"
+  },
   "brice sensabaugh": {
     "athleteApiRef": null,
     "espnId": "5105839",
@@ -626,6 +696,20 @@
     "normalizedEspnName": "bruce brown",
     "normalizedInputName": "bruce brown",
     "similarity": 1.0
+  },
+  "bruce thornton": {
+    "athleteApiRef": null,
+    "espnId": "5105837",
+    "espnName": "Bruce Thornton",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5105837.png",
+    "inputName": "Bruce Thornton"
+  },
+  "bryce hopkins": {
+    "athleteApiRef": null,
+    "espnId": "4565698",
+    "espnName": "Bryce Hopkins",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4565698.png",
+    "inputName": "Bryce Hopkins"
   },
   "bryce mcgowens": {
     "athleteApiRef": null,
@@ -696,6 +780,13 @@
     "normalizedInputName": "caleb martin",
     "similarity": 1.0
   },
+  "caleb wilson": {
+    "athleteApiRef": null,
+    "espnId": "5095151",
+    "espnName": "Caleb Wilson",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5095151.png",
+    "inputName": "Caleb Wilson"
+  },
   "cam christie": {
     "athleteApiRef": null,
     "espnId": "4845363",
@@ -718,6 +809,13 @@
     "normalizedInputName": "cam spencer",
     "similarity": 1.0
   },
+  "cam thomas": {
+    "athleteApiRef": null,
+    "espnId": "4432174",
+    "espnName": "Cam Thomas",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4432174.png",
+    "inputName": "Cam Thomas"
+  },
   "cam whitmore": {
     "athleteApiRef": null,
     "espnId": "5105592",
@@ -728,6 +826,20 @@
     "normalizedEspnName": "cam whitmore",
     "normalizedInputName": "cam whitmore",
     "similarity": 1.0
+  },
+  "cameron boozer": {
+    "athleteApiRef": null,
+    "espnId": "5041935",
+    "espnName": "Cameron Boozer",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5041935.png",
+    "inputName": "Cameron Boozer"
+  },
+  "cameron carr": {
+    "athleteApiRef": null,
+    "espnId": "5113969",
+    "espnName": "Cameron Carr",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5113969.png",
+    "inputName": "Cameron Carr"
   },
   "cameron johnson": {
     "athleteApiRef": null,
@@ -750,6 +862,13 @@
     "normalizedEspnName": "caris levert",
     "normalizedInputName": "caris levert",
     "similarity": 1.0
+  },
+  "carson cooper": {
+    "athleteApiRef": null,
+    "espnId": "5105817",
+    "espnName": "Carson Cooper",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5105817.png",
+    "inputName": "Carson Cooper"
   },
   "carter bryant": {
     "athleteApiRef": null,
@@ -824,6 +943,13 @@
     "normalizedInputName": "chet holmgren",
     "similarity": 1.0
   },
+  "chris cenac": {
+    "athleteApiRef": null,
+    "espnId": "5142621",
+    "espnName": "Chris Cenac Jr.",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5142621.png",
+    "inputName": "Chris Cenac Jr."
+  },
   "chris manon": {
     "athleteApiRef": null,
     "espnId": "4702972",
@@ -837,6 +963,13 @@
     "espnName": "Chris Youngblood",
     "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4706557.png",
     "inputName": "Chris Youngblood"
+  },
+  "christian anderson": {
+    "athleteApiRef": null,
+    "espnId": "5060701",
+    "espnName": "Christian Anderson",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5060701.png",
+    "inputName": "Christian Anderson Jr."
   },
   "christian braun": {
     "athleteApiRef": null,
@@ -1023,6 +1156,13 @@
     "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4279318.png",
     "inputName": "Daeqwon Plowden"
   },
+  "dailyn swain": {
+    "athleteApiRef": null,
+    "espnId": "4848625",
+    "espnName": "Dailyn Swain",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4848625.png",
+    "inputName": "Dailyn Swain"
+  },
   "dalano banton": {
     "athleteApiRef": null,
     "espnId": "4397885",
@@ -1055,6 +1195,13 @@
     "normalizedEspnName": "dalton knecht",
     "normalizedInputName": "dalton knecht",
     "similarity": 1.0
+  },
+  "damian lillard": {
+    "athleteApiRef": null,
+    "espnId": "6606",
+    "espnName": "Damian Lillard",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/6606.png",
+    "inputName": "Damian Lillard"
   },
   "daniel gafford": {
     "athleteApiRef": null,
@@ -1100,6 +1247,13 @@
     "normalizedInputName": "dariq whitehead",
     "similarity": 1.0
   },
+  "darius acuff": {
+    "athleteApiRef": null,
+    "espnId": "5142620",
+    "espnName": "Darius Acuff Jr.",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5142620.png",
+    "inputName": "Darius Acuff Jr."
+  },
   "darius garland": {
     "athleteApiRef": null,
     "espnId": "4396907",
@@ -1121,6 +1275,13 @@
     "normalizedEspnName": "daron holmes",
     "normalizedInputName": "daron holmes",
     "similarity": 1.0
+  },
+  "darryn peterson": {
+    "athleteApiRef": null,
+    "espnId": "5041955",
+    "espnName": "Darryn Peterson",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5041955.png",
+    "inputName": "Darryn Peterson"
   },
   "david jones garca a": {
     "athleteApiRef": null,
@@ -1392,6 +1553,13 @@
     "normalizedInputName": "dillon jones",
     "similarity": 1.0
   },
+  "dillon mitchell": {
+    "athleteApiRef": null,
+    "espnId": "5106283",
+    "espnName": "Dillon Mitchell",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5106283.png",
+    "inputName": "Dillon Mitchell"
+  },
   "domantas sabonis": {
     "athleteApiRef": null,
     "espnId": "3155942",
@@ -1535,6 +1703,13 @@
     "normalizedInputName": "duncan robinson",
     "similarity": 1.0
   },
+  "duop reath": {
+    "athleteApiRef": null,
+    "espnId": "4066268",
+    "espnName": "Duop Reath",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4066268.png",
+    "inputName": "Duop Reath"
+  },
   "dwight powell": {
     "athleteApiRef": null,
     "espnId": "2531367",
@@ -1586,6 +1761,13 @@
     "normalizedInputName": "e j liddell",
     "similarity": 1.0
   },
+  "ebuka okorie": {
+    "athleteApiRef": null,
+    "espnId": "5258459",
+    "espnName": "Ebuka Okorie",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5258459.png",
+    "inputName": "Ebuka Okorie"
+  },
   "egor d min": {
     "athleteApiRef": null,
     "espnId": "5175643",
@@ -1618,12 +1800,26 @@
     "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4432872.png",
     "inputName": "Emanuel Miller"
   },
+  "emanuel sharp": {
+    "athleteApiRef": null,
+    "espnId": "5106058",
+    "espnName": "Emanuel Sharp",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5106058.png",
+    "inputName": "Emanuel Sharp"
+  },
   "enrique freeman": {
     "athleteApiRef": null,
     "espnId": "4592699",
     "espnName": "Enrique Freeman",
     "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4592699.png",
     "inputName": "Enrique Freeman"
+  },
+  "ernest udeh": {
+    "athleteApiRef": null,
+    "espnId": "5106261",
+    "espnName": "Ernest Udeh Jr.",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5106261.png",
+    "inputName": "Ernest Udeh Jr."
   },
   "ethan thompson": {
     "athleteApiRef": null,
@@ -1643,6 +1839,13 @@
     "normalizedInputName": "evan mobley",
     "similarity": 1.0
   },
+  "felix okpara": {
+    "athleteApiRef": null,
+    "espnId": "5105841",
+    "espnName": "Felix Okpara",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5105841.png",
+    "inputName": "Felix Okpara"
+  },
   "franz wagner": {
     "athleteApiRef": null,
     "espnId": "4566434",
@@ -1653,6 +1856,13 @@
     "normalizedEspnName": "franz wagner",
     "normalizedInputName": "franz wagner",
     "similarity": 1.0
+  },
+  "fred vanvleet": {
+    "athleteApiRef": null,
+    "espnId": "2991230",
+    "espnName": "Fred VanVleet",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/2991230.png",
+    "inputName": "Fred VanVleet"
   },
   "gabe vincent": {
     "athleteApiRef": null,
@@ -1709,6 +1919,13 @@
     "normalizedInputName": "gary trent",
     "similarity": 1.0
   },
+  "georges niang": {
+    "athleteApiRef": null,
+    "espnId": "2990969",
+    "espnName": "Georges Niang",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/2990969.png",
+    "inputName": "Georges Niang"
+  },
   "gg jackson": {
     "athleteApiRef": null,
     "espnId": "5105550",
@@ -1753,6 +1970,20 @@
     "normalizedInputName": "gradey dick",
     "similarity": 1.0
   },
+  "graham ike": {
+    "athleteApiRef": null,
+    "espnId": "4703396",
+    "espnName": "Graham Ike",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4703396.png",
+    "inputName": "Graham Ike"
+  },
+  "grant nelson": {
+    "athleteApiRef": null,
+    "espnId": "4702670",
+    "espnName": "Grant Nelson",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4702670.png",
+    "inputName": "Grant Nelson"
+  },
   "grant williams": {
     "athleteApiRef": null,
     "espnId": "4066218",
@@ -1796,6 +2027,13 @@
     "normalizedEspnName": "gui santos",
     "normalizedInputName": "gui santos",
     "similarity": 1.0
+  },
+  "hannes steinbach": {
+    "athleteApiRef": null,
+    "espnId": "5281370",
+    "espnName": "Hannes Steinbach",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5281370.png",
+    "inputName": "Hannes Steinbach"
   },
   "harrison barnes": {
     "athleteApiRef": null,
@@ -1913,6 +2151,13 @@
     "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4592857.png",
     "inputName": "Isaiah Crawford"
   },
+  "isaiah evans": {
+    "athleteApiRef": null,
+    "espnId": "5061585",
+    "espnName": "Isaiah Evans",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5061585.png",
+    "inputName": "Isaiah Evans"
+  },
   "isaiah hartenstein": {
     "athleteApiRef": null,
     "espnId": "4222252",
@@ -1993,6 +2238,13 @@
     "normalizedInputName": "ja kobe walter",
     "similarity": 1.0
   },
+  "ja kobi gillespie": {
+    "athleteApiRef": null,
+    "espnId": "5107968",
+    "espnName": "Ja'Kobi Gillespie",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5107968.png",
+    "inputName": "Ja'Kobi Gillespie"
+  },
   "ja morant": {
     "athleteApiRef": null,
     "espnId": "4279888",
@@ -2025,6 +2277,20 @@
     "normalizedEspnName": "jabari walker",
     "normalizedInputName": "jabari walker",
     "similarity": 1.0
+  },
+  "jaden akins": {
+    "athleteApiRef": null,
+    "espnId": "4683730",
+    "espnName": "Jaden Akins",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4683730.png",
+    "inputName": "Jaden Akins"
+  },
+  "jaden bradley": {
+    "athleteApiRef": null,
+    "espnId": "4432737",
+    "espnName": "Jaden Bradley",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4432737.png",
+    "inputName": "Jaden Bradley"
   },
   "jaden hardy": {
     "athleteApiRef": null,
@@ -2259,6 +2525,13 @@
     "normalizedInputName": "james harden",
     "similarity": 1.0
   },
+  "james wiseman": {
+    "athleteApiRef": null,
+    "espnId": "4432808",
+    "espnName": "James Wiseman",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4432808.png",
+    "inputName": "James Wiseman"
+  },
   "jamir watkins": {
     "athleteApiRef": null,
     "espnId": "4606840",
@@ -2309,6 +2582,13 @@
     "normalizedEspnName": "jaren jackson",
     "normalizedInputName": "jaren jackson",
     "similarity": 1.0
+  },
+  "jaron pierre": {
+    "athleteApiRef": null,
+    "espnId": "4703115",
+    "espnName": "Jaron Pierre Jr.",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4703115.png",
+    "inputName": "Jaron Pierre Jr."
   },
   "jarred vanderbilt": {
     "athleteApiRef": null,
@@ -2416,6 +2696,13 @@
     "normalizedInputName": "jaylen wells",
     "similarity": 1.0
   },
+  "jaylin sellers": {
+    "athleteApiRef": null,
+    "espnId": "4898010",
+    "espnName": "Jaylin Sellers",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4898010.png",
+    "inputName": "Jaylin Sellers"
+  },
   "jaylin williams": {
     "athleteApiRef": null,
     "espnId": "4432823",
@@ -2437,6 +2724,13 @@
     "normalizedEspnName": "jaylon tyson",
     "normalizedInputName": "jaylon tyson",
     "similarity": 1.0
+  },
+  "jayson kent": {
+    "athleteApiRef": null,
+    "espnId": "4703889",
+    "espnName": "Jayson Kent",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4703889.png",
+    "inputName": "Jayson Kent"
   },
   "jayson tatum": {
     "athleteApiRef": null,
@@ -2647,6 +2941,13 @@
     "normalizedInputName": "johnny furphy",
     "similarity": 1.0
   },
+  "jonas aidoo": {
+    "athleteApiRef": null,
+    "espnId": "4684682",
+    "espnName": "Jonas Aidoo",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4684682.png",
+    "inputName": "Jonas Aidoo"
+  },
   "jonas valanciunas": {
     "athleteApiRef": null,
     "espnId": "6477",
@@ -2779,6 +3080,13 @@
     "normalizedInputName": "jose alvarado",
     "similarity": 1.0
   },
+  "josh dix": {
+    "athleteApiRef": null,
+    "espnId": "5105800",
+    "espnName": "Josh Dix",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5105800.png",
+    "inputName": "Josh Dix"
+  },
   "josh giddey": {
     "athleteApiRef": null,
     "espnId": "4871145",
@@ -2834,6 +3142,13 @@
     "normalizedInputName": "josh okogie",
     "similarity": 1.0
   },
+  "joshua jefferson": {
+    "athleteApiRef": null,
+    "espnId": "4870564",
+    "espnName": "Joshua Jefferson",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4870564.png",
+    "inputName": "Joshua Jefferson"
+  },
   "jrue holiday": {
     "athleteApiRef": null,
     "espnId": "3995",
@@ -2866,6 +3181,13 @@
     "normalizedEspnName": "julian phillips",
     "normalizedInputName": "julian phillips",
     "similarity": 1.0
+  },
+  "julian reese": {
+    "athleteApiRef": null,
+    "espnId": "4683742",
+    "espnName": "Julian Reese",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4683742.png",
+    "inputName": "Julian Reese"
   },
   "julian strawther": {
     "athleteApiRef": null,
@@ -2940,6 +3262,13 @@
     "normalizedInputName": "kam jones",
     "similarity": 1.0
   },
+  "karim lopez": {
+    "athleteApiRef": null,
+    "espnId": "5231919",
+    "espnName": "Karim Lopez",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5231919.png",
+    "inputName": "Karim Lopez"
+  },
   "karl anthony towns": {
     "athleteApiRef": null,
     "espnId": "3136195",
@@ -2997,6 +3326,13 @@
     "normalizedEspnName": "kawhi leonard",
     "normalizedInputName": "kawhi leonard",
     "similarity": 1.0
+  },
+  "keaton wagler": {
+    "athleteApiRef": null,
+    "espnId": "5254165",
+    "espnName": "Keaton Wagler",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5254165.png",
+    "inputName": "Keaton Wagler"
   },
   "keaton wallace": {
     "athleteApiRef": null,
@@ -3232,6 +3568,13 @@
     "normalizedInputName": "killian hayes",
     "similarity": 1.0
   },
+  "kingston flemings": {
+    "athleteApiRef": null,
+    "espnId": "5149077",
+    "espnName": "Kingston Flemings",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5149077.png",
+    "inputName": "Kingston Flemings"
+  },
   "kj simpson": {
     "athleteApiRef": null,
     "espnId": "4683834",
@@ -3250,6 +3593,13 @@
     "normalizedInputName": "klay thompson",
     "similarity": 1.0
   },
+  "koa peat": {
+    "athleteApiRef": null,
+    "espnId": "5041953",
+    "espnName": "Koa Peat",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5041953.png",
+    "inputName": "Koa Peat"
+  },
   "kobe brown": {
     "athleteApiRef": null,
     "espnId": "4431752",
@@ -3260,6 +3610,13 @@
     "normalizedEspnName": "kobe brown",
     "normalizedInputName": "kobe brown",
     "similarity": 1.0
+  },
+  "kobe bufkin": {
+    "athleteApiRef": null,
+    "espnId": "4683736",
+    "espnName": "Kobe Bufkin",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4683736.png",
+    "inputName": "Kobe Bufkin"
   },
   "kobe sanders": {
     "athleteApiRef": null,
@@ -3367,6 +3724,13 @@
     "normalizedInputName": "kyle lowry",
     "similarity": 1.0
   },
+  "kyrie irving": {
+    "athleteApiRef": null,
+    "espnId": "6442",
+    "espnName": "Kyrie Irving",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/6442.png",
+    "inputName": "Kyrie Irving"
+  },
   "kyshawn george": {
     "athleteApiRef": null,
     "espnId": "5174563",
@@ -3377,6 +3741,13 @@
     "normalizedEspnName": "kyshawn george",
     "normalizedInputName": "kyshawn george",
     "similarity": 1.0
+  },
+  "labaron philon": {
+    "athleteApiRef": null,
+    "espnId": "4873090",
+    "espnName": "Labaron Philon Jr.",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4873090.png",
+    "inputName": "Labaron Philon Jr."
   },
   "lachlan olbrich": {
     "athleteApiRef": null,
@@ -3428,6 +3799,13 @@
     "normalizedEspnName": "lauri markkanen",
     "normalizedInputName": "lauri markkanen",
     "similarity": 1.0
+  },
+  "lawson lovering": {
+    "athleteApiRef": null,
+    "espnId": "4596528",
+    "espnName": "Lawson Lovering",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4596528.png",
+    "inputName": "Lawson Lovering"
   },
   "leaky black": {
     "athleteApiRef": null,
@@ -3553,12 +3931,26 @@
     "normalizedInputName": "mac mcclung",
     "similarity": 1.0
   },
+  "malachi smith": {
+    "athleteApiRef": null,
+    "espnId": "4397784",
+    "espnName": "Malachi Smith",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4397784.png",
+    "inputName": "Malachi Smith"
+  },
   "malevy leons": {
     "athleteApiRef": null,
     "espnId": "4897449",
     "espnName": "Malevy Leons",
     "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4897449.png",
     "inputName": "Malevy Leons"
+  },
+  "malik dia": {
+    "athleteApiRef": null,
+    "espnId": "4712862",
+    "espnName": "Malik Dia",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4712862.png",
+    "inputName": "Malik Dia"
   },
   "malik monk": {
     "athleteApiRef": null,
@@ -3570,6 +3962,13 @@
     "normalizedEspnName": "malik monk",
     "normalizedInputName": "malik monk",
     "similarity": 1.0
+  },
+  "maliq brown": {
+    "athleteApiRef": null,
+    "espnId": "5105337",
+    "espnName": "Maliq Brown",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5105337.png",
+    "inputName": "Maliq Brown"
   },
   "marcus sasser": {
     "athleteApiRef": null,
@@ -3592,6 +3991,13 @@
     "normalizedEspnName": "marcus smart",
     "normalizedInputName": "marcus smart",
     "similarity": 1.0
+  },
+  "mario hezonja": {
+    "athleteApiRef": null,
+    "espnId": "2995706",
+    "espnName": "Mario Hezonja",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/2995706.png",
+    "inputName": "Mario Hezonja"
   },
   "marjon beauchamp": {
     "athleteApiRef": null,
@@ -3706,6 +4112,13 @@
     "normalizedInputName": "maxime raynaud",
     "similarity": 1.0
   },
+  "meleek thomas": {
+    "athleteApiRef": null,
+    "espnId": "5041951",
+    "espnName": "Meleek Thomas",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5041951.png",
+    "inputName": "Meleek Thomas"
+  },
   "micah peavy": {
     "athleteApiRef": null,
     "espnId": "4432185",
@@ -3761,6 +4174,13 @@
     "normalizedInputName": "mike conley",
     "similarity": 1.0
   },
+  "mikel brown": {
+    "athleteApiRef": null,
+    "espnId": "5101761",
+    "espnName": "Mikel Brown Jr.",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5101761.png",
+    "inputName": "Mikel Brown Jr."
+  },
   "miles bridges": {
     "athleteApiRef": null,
     "espnId": "4066383",
@@ -3794,6 +4214,13 @@
     "normalizedInputName": "mitchell robinson",
     "similarity": 1.0
   },
+  "mo bamba": {
+    "athleteApiRef": null,
+    "espnId": "4277919",
+    "espnName": "Mo Bamba",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4277919.png",
+    "inputName": "Mo Bamba"
+  },
   "mohamed diawara": {
     "athleteApiRef": null,
     "espnId": "5289900",
@@ -3804,6 +4231,13 @@
     "normalizedEspnName": "mohamed diawara",
     "normalizedInputName": "mohamed diawara",
     "similarity": 1.0
+  },
+  "morez johnson": {
+    "athleteApiRef": null,
+    "espnId": "4873153",
+    "espnName": "Morez Johnson Jr.",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4873153.png",
+    "inputName": "Morez Johnson Jr."
   },
   "moritz wagner": {
     "athleteApiRef": null,
@@ -3914,6 +4348,20 @@
     "normalizedInputName": "naji marshall",
     "similarity": 1.0
   },
+  "nate ament": {
+    "athleteApiRef": null,
+    "espnId": "5164559",
+    "espnName": "Nate Ament",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5164559.png",
+    "inputName": "Nate Ament"
+  },
+  "nate bittle": {
+    "athleteApiRef": null,
+    "espnId": "4432586",
+    "espnName": "Nate Bittle",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4432586.png",
+    "inputName": "Nate Bittle"
+  },
   "nate williams": {
     "athleteApiRef": null,
     "espnId": "4397821",
@@ -3953,6 +4401,13 @@
     "normalizedEspnName": "nic claxton",
     "normalizedInputName": "nic claxton",
     "similarity": 1.0
+  },
+  "nick martinelli": {
+    "athleteApiRef": null,
+    "espnId": "5105832",
+    "espnName": "Nick Martinelli",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5105832.png",
+    "inputName": "Nick Martinelli"
   },
   "nick richards": {
     "athleteApiRef": null,
@@ -4124,6 +4579,13 @@
     "normalizedEspnName": "nolan traore",
     "normalizedInputName": "nolan traore",
     "similarity": 1.0
+  },
+  "norchad omier": {
+    "athleteApiRef": null,
+    "espnId": "4702134",
+    "espnName": "Norchad Omier",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4702134.png",
+    "inputName": "Norchad Omier"
   },
   "norman powell": {
     "athleteApiRef": null,
@@ -4587,6 +5049,13 @@
     "normalizedInputName": "russell westbrook",
     "similarity": 1.0
   },
+  "ryan conwell": {
+    "athleteApiRef": null,
+    "espnId": "5107157",
+    "espnName": "Ryan Conwell",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5107157.png",
+    "inputName": "Ryan Conwell"
+  },
   "ryan dunn": {
     "athleteApiRef": null,
     "espnId": "4888725",
@@ -4714,6 +5183,13 @@
     "normalizedEspnName": "scotty pippen",
     "normalizedInputName": "scotty pippen",
     "similarity": 1.0
+  },
+  "sergio de larrea": {
+    "athleteApiRef": null,
+    "espnId": "5279129",
+    "espnName": "Sergio de Larrea",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5279129.png",
+    "inputName": "Sergio de Larrea"
   },
   "seth curry": {
     "athleteApiRef": null,
@@ -4854,6 +5330,13 @@
     "normalizedInputName": "t j mcconnell",
     "similarity": 1.0
   },
+  "tacko fall": {
+    "athleteApiRef": null,
+    "espnId": "3904625",
+    "espnName": "Tacko Fall",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3904625.png",
+    "inputName": "Tacko Fall"
+  },
   "taelon peter": {
     "athleteApiRef": null,
     "espnId": "4703421",
@@ -4878,6 +5361,13 @@
     "normalizedEspnName": "tari eason",
     "normalizedInputName": "tari eason",
     "similarity": 1.0
+  },
+  "tarris reed": {
+    "athleteApiRef": null,
+    "espnId": "5105809",
+    "espnName": "Tarris Reed Jr.",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5105809.png",
+    "inputName": "Tarris Reed Jr."
   },
   "taurean prince": {
     "athleteApiRef": null,
@@ -4967,6 +5457,20 @@
     "normalizedInputName": "tim hardaway",
     "similarity": 1.0
   },
+  "tobe awaka": {
+    "athleteApiRef": null,
+    "espnId": "5105555",
+    "espnName": "Tobe Awaka",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5105555.png",
+    "inputName": "Tobe Awaka"
+  },
+  "tobi lawal": {
+    "athleteApiRef": null,
+    "espnId": "5106040",
+    "espnName": "Tobi Lawal",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5106040.png",
+    "inputName": "Tobi Lawal"
+  },
   "tobias harris": {
     "athleteApiRef": null,
     "espnId": "6440",
@@ -5036,6 +5540,13 @@
     "normalizedInputName": "trayce jackson davis",
     "similarity": 1.0
   },
+  "tre donaldson": {
+    "athleteApiRef": null,
+    "espnId": "4837356",
+    "espnName": "Tre Donaldson",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4837356.png",
+    "inputName": "Tre Donaldson"
+  },
   "tre johnson": {
     "athleteApiRef": null,
     "espnId": "5238230",
@@ -5080,6 +5591,13 @@
     "normalizedInputName": "trendon watford",
     "similarity": 1.0
   },
+  "trevon brazile": {
+    "athleteApiRef": null,
+    "espnId": "4698719",
+    "espnName": "Trevon Brazile",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4698719.png",
+    "inputName": "Trevon Brazile"
+  },
   "trevor keels": {
     "athleteApiRef": null,
     "espnId": "4432645",
@@ -5100,6 +5618,13 @@
     "espnName": "Trey Jemison III",
     "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4395623.png",
     "inputName": "Trey Jemison"
+  },
+  "trey lyles": {
+    "athleteApiRef": null,
+    "espnId": "3136196",
+    "espnName": "Trey Lyles",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/3136196.png",
+    "inputName": "Trey Lyles"
   },
   "trey murphy": {
     "athleteApiRef": null,
@@ -5155,6 +5680,13 @@
     "normalizedInputName": "ty jerome",
     "similarity": 1.0
   },
+  "tyler bilodeau": {
+    "athleteApiRef": null,
+    "espnId": "5105626",
+    "espnName": "Tyler Bilodeau",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5105626.png",
+    "inputName": "Tyler Bilodeau"
+  },
   "tyler herro": {
     "athleteApiRef": null,
     "espnId": "4395725",
@@ -5177,6 +5709,13 @@
     "normalizedInputName": "tyler kolek",
     "similarity": 1.0
   },
+  "tyler nickel": {
+    "athleteApiRef": null,
+    "espnId": "4838721",
+    "espnName": "Tyler Nickel",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4838721.png",
+    "inputName": "Tyler Nickel"
+  },
   "tyler smith": {
     "athleteApiRef": null,
     "espnId": "5167876",
@@ -5187,6 +5726,13 @@
     "normalizedEspnName": "tyler smith",
     "normalizedInputName": "tyler smith",
     "similarity": 1.0
+  },
+  "tyrese haliburton": {
+    "athleteApiRef": null,
+    "espnId": "4396993",
+    "espnName": "Tyrese Haliburton",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4396993.png",
+    "inputName": "Tyrese Haliburton"
   },
   "tyrese martin": {
     "athleteApiRef": null,
@@ -5384,6 +5930,13 @@
     "normalizedInputName": "yanic konan niederhauser",
     "similarity": 1.0
   },
+  "yaxel lendeborg": {
+    "athleteApiRef": null,
+    "espnId": "5175737",
+    "espnName": "Yaxel Lendeborg",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5175737.png",
+    "inputName": "Yaxel Lendeborg"
+  },
   "yuki kawamura": {
     "athleteApiRef": null,
     "espnId": "5159895",
@@ -5446,6 +5999,13 @@
     "normalizedInputName": "zach lavine",
     "similarity": 1.0
   },
+  "zack austin": {
+    "athleteApiRef": null,
+    "espnId": "4702099",
+    "espnName": "Zack Austin",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/4702099.png",
+    "inputName": "Zack Austin"
+  },
   "zeke nnaji": {
     "athleteApiRef": null,
     "espnId": "4431690",
@@ -5478,6 +6038,13 @@
     "normalizedEspnName": "zion williamson",
     "normalizedInputName": "zion williamson",
     "similarity": 1.0
+  },
+  "zuby ejiofor": {
+    "athleteApiRef": null,
+    "espnId": "5106262",
+    "espnName": "Zuby Ejiofor",
+    "headshotUrl": "https://a.espncdn.com/i/headshots/nba/players/full/5106262.png",
+    "inputName": "Zuby Ejiofor"
   },
   "zyon pullin": {
     "athleteApiRef": null,

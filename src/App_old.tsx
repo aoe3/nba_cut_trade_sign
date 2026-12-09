@@ -1,11 +1,11 @@
 import { useEffect, useReducer, useState } from "react";
 import "./App.css";
-import gameData from "./data/games/game_2026-04-10.json";
+import { getDailyGameByDate, getInitialDailyDate } from "./utils/dailyGames";
 import type { DailyGame, Player } from "./game/types";
 import { buildInitialGameState, gameReducer } from "./game/gameReducer";
 import { getOrderedRows } from "./game/selectors";
 
-const game = gameData as DailyGame;
+const game = getDailyGameByDate(getInitialDailyDate()) as DailyGame;
 
 type Position = "PG" | "SG" | "SF" | "PF" | "C";
 

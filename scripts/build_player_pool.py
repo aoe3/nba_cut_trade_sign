@@ -34,6 +34,7 @@ import sys
 import time
 import unicodedata
 from dataclasses import asdict, dataclass
+from datetime import date
 from difflib import SequenceMatcher
 from typing import Any, Dict, List, Optional, Sequence, Set, Tuple
 
@@ -41,8 +42,6 @@ import requests
 from bs4 import BeautifulSoup
 
 DEFAULT_JSON_OUTPUT_PATH = "src/data/players.json"
-DEFAULT_CURRENT_SEASON = "2025-26"
-DEFAULT_PREVIOUS_SEASON = "2024-25"
 DEFAULT_ESPN_CACHE_PATH = "src/data/espn_headshots.json"
 DEFAULT_ESPN_SALARY_CACHE_PATH = "src/data/espn_salaries.json"
 
@@ -266,7 +265,7 @@ def main() -> None:
 
     output_json_path = DEFAULT_JSON_OUTPUT_PATH
     output_csv_path: Optional[str] = None
-    current_season = DEFAULT_CURRENT_SEASON
+    current_season: Optional[str] = None
 
     if arg1 is None:
         pass
@@ -284,19 +283,16 @@ def main() -> None:
     if arg3:
         current_season = arg3
 
-    previous_season = (
-        DEFAULT_PREVIOUS_SEASON
-        if current_season == DEFAULT_CURRENT_SEASON
-        else derive_previous_season(current_season)
-    )
+    if current_season is None:
+        current_season, current_box = detect_current_season()
+    else:
+        current_box = fetch_basketball_reference_per_game(current_season)
+    previous_season = derive_previous_season(current_season)
 
-    print(f"Building player pool for {current_season}...")
+    print(f"Building player pool for {current_season} (previous: {previous_season})...")
     print(f"JSON output: {output_json_path}")
     if output_csv_path:
         print(f"CSV output:  {output_csv_path}")
-
-    print("Fetching current-season BBR per-game stats...")
-    current_box = fetch_basketball_reference_per_game(current_season)
 
     fallback_team_gp = build_team_gp_fallback_from_current_box(current_box)
 
@@ -316,7 +312,9 @@ def main() -> None:
     team_contracts: Dict[Tuple[str, str], Dict[str, Any]] = {}
 
     print("Fetching ESPN salary fallbacks...")
-    espn_salary_lookup = load_or_build_espn_salary_lookup(DEFAULT_ESPN_SALARY_CACHE_PATH)
+    espn_salary_lookup = load_or_build_espn_salary_lookup(
+        DEFAULT_ESPN_SALARY_CACHE_PATH.replace(".json", f"_{current_season}.json")
+    )
 
     player_names = [group["displayName"] for _, group in sorted(current_box.items())]
     print(f"Loaded {len(player_names)} current-season players with at least 1 game from BBR.")
@@ -636,7 +634,7 @@ def season_to_end_year(season: str) -> int:
     start_year = int(start_year_str)
     end_suffix = int(end_suffix_str)
     century = (start_year // 100) * 100
-    return century + end_suffix
+    return century + end_suffix + (100 if end_suffix < start_year % 100 else 0)
 
 
 def maybe_fix_mojibake(value: str) -> str:
@@ -1046,6 +1044,28 @@ def choose_stats_and_display_team(rows: List[Dict[str, Any]]) -> Tuple[Optional[
     return stats_row, normalize_team_abbr(display_team)
 
 
+class SeasonNotStarted(Exception):
+    """A recognized season page has no played games."""
+
+
+def detect_current_season(today: Optional[date] = None) -> Tuple[str, Dict[str, Dict[str, Any]]]:
+    year = (today or date.today()).year
+    candidate = f"{year}-{(year + 1) % 100:02d}"
+    try:
+        players = fetch_basketball_reference_per_game(candidate)
+    except SeasonNotStarted:
+        pass
+    except requests.HTTPError as exc:
+        if exc.response is None or exc.response.status_code != 404:
+            raise
+    else:
+        print(f"Detected season {candidate}: {len(players)} players with games played.")
+        return candidate, players
+    previous = derive_previous_season(candidate)
+    print(f"Season {candidate} not available yet; using {previous}.")
+    return previous, fetch_basketball_reference_per_game(previous)
+
+
 def fetch_basketball_reference_per_game(season: str) -> Dict[str, Dict[str, Any]]:
     end_year = season_to_end_year(season)
     url = BASKETBALL_REFERENCE_PER_GAME_TEMPLATE.format(end_year=end_year)
@@ -1071,7 +1091,7 @@ def fetch_basketball_reference_per_game(season: str) -> Dict[str, Dict[str, Any]
         has_team = "team_id" in data_stats or "team_name_abbr" in data_stats
         has_points = "pts_per_g" in data_stats or "pts" in data_stats
         has_fg = "fg_per_g" in data_stats or "fg" in data_stats
-        enough_rows = len(non_header_rows(candidate)) >= 100
+        enough_rows = bool(non_header_rows(candidate)) or candidate.get("id") in ("per_game_stats", "per_game", "players_per_game")
 
         return has_name and has_games and has_team and has_points and has_fg and enough_rows
 
@@ -1126,32 +1146,10 @@ def fetch_basketball_reference_per_game(season: str) -> Dict[str, Dict[str, Any]
 
     parsed_rows = parse_bbr_player_rows_from_table(table)
 
-    if len(parsed_rows) < 100:
-        with open("br_per_game_debug.html", "w", encoding="utf-8") as f:
-            f.write(html)
-
-        debug_info = {
-            "selected_table_id": table.get("id"),
-            "selected_table_class": table.get("class"),
-            "selected_row_count": len(non_header_rows(table)),
-            "parsed_row_count": len(parsed_rows),
-            "selected_table_data_stats": sorted(
-                {
-                    el.get("data-stat")
-                    for el in table.select("[data-stat]")
-                    if el.get("data-stat")
-                }
-            )[:120],
-        }
-
-        with open("br_per_game_selected_table_debug.json", "w", encoding="utf-8") as f:
-            json.dump(debug_info, f, indent=2)
-
-        raise RuntimeError(
-            "Selected a per-game table candidate, but parsed too few player rows. "
-            "Saved raw HTML to br_per_game_debug.html and selected-table metadata to "
-            "br_per_game_selected_table_debug.json"
-        )
+    if not parsed_rows:
+        if not non_header_rows(table):
+            raise SeasonNotStarted(season)
+        raise RuntimeError("Per-game table has rows but none could be parsed.")
 
     by_player: Dict[str, List[Dict[str, Any]]] = {}
     display_name_by_norm: Dict[str, str] = {}
@@ -1221,9 +1219,9 @@ def fetch_basketball_reference_per_game(season: str) -> Dict[str, Dict[str, Any]
         }
 
     if not result:
-        raise RuntimeError(
-            "Per-game table parsed, but produced zero players after row normalization."
-        )
+        if all(safe_int(first_present(row, ["g", "games"])) == 0 for row in parsed_rows):
+            raise SeasonNotStarted(season)
+        raise RuntimeError("Per-game table parsed, but produced zero usable players.")
 
     return result
 

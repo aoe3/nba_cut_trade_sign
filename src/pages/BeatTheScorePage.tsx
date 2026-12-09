@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import publishedGameData from "../data/games/game_2026-04-10.json";
+import { getDailyGameByDate, getInitialDailyDate } from "../utils/dailyGames";
 import { ActionButtons } from "../components/ActionButtons";
 import { HowToPlayModal } from "../components/HowToPlayModal";
 import { LoadingOverlay } from "../components/LoadingOverlay";
@@ -31,7 +31,7 @@ type PathChip = {
   text: string;
 };
 
-const publishedGame = publishedGameData as DailyGame;
+const publishedGame = getDailyGameByDate(getInitialDailyDate()) as DailyGame;
 const POSITIONS: Position[] = ["PG", "SG", "SF", "PF", "C"];
 const SILHOUETTE_URL = `${import.meta.env.BASE_URL}cpu-silhouette.svg`;
 const JACKPOT_SCORE_MULTIPLIER = 1.1;

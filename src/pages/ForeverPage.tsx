@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import publishedGameData from "../data/games/game_2026-04-10.json";
+import { getDailyGameByDate, getInitialDailyDate } from "../utils/dailyGames";
 import { GameBoard } from "../components/GameBoard";
 import { HowToPlayModal } from "../components/HowToPlayModal";
 import { LoadingOverlay } from "../components/LoadingOverlay";
@@ -17,7 +17,7 @@ type ForeverPageProps = {
   onChangeMode: (mode: AppMode) => void;
 };
 
-const publishedGame = publishedGameData as DailyGame;
+const publishedGame = getDailyGameByDate(getInitialDailyDate()) as DailyGame;
 const FOREVER_GAME_STORAGE_KEY = "cut-trade-sign:forever-game";
 const FOREVER_STATE_STORAGE_KEY = "cut-trade-sign:forever-state";
 

@@ -4265,3 +4265,16 @@ h1 {
     border-radius: 20px;
   }
 }
+
+/* Daily archive calendar */
+.date-nav { position: relative; }
+.date-nav__trigger { border: 0; background: transparent; font: inherit; font-weight: 800; cursor: pointer; padding: 8px 4px; border-radius: 8px; }
+.date-nav__trigger:hover, .date-nav__trigger[aria-expanded="true"] { background: rgba(40, 55, 86, 0.82); }
+.date-nav__calendar { position: absolute; top: calc(100% + 8px); left: 50%; transform: translateX(-50%); z-index: 100; width: 280px; max-width: 90vw; box-sizing: border-box; padding: 12px; border: 1px solid #52627f; border-radius: 14px; background: #151d2c; color: #f5f7fb; box-shadow: 0 14px 30px #0008; }
+.date-nav__month { display: flex; align-items: center; justify-content: space-between; gap: 4px; }
+.date-nav__grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 3px; text-align: center; }
+.date-nav__weekday { font-size: 0.75rem; color: #aab6cc; padding: 6px 0; }
+.date-nav__day { min-height: 32px; border: 1px solid transparent; border-radius: 7px; background: #283756; color: #f5f7fb; font: inherit; cursor: pointer; }
+.date-nav__day:disabled { background: transparent; color: #77839a; cursor: not-allowed; }
+.date-nav__day:hover:not(:disabled), .date-nav__day[aria-pressed="true"] { background: #42649b; border-color: #a2c5ff; }
+.date-nav__hint { margin-top: 10px; font-size: 0.75rem; color: #aab6cc; text-align: center; }
