@@ -1,10 +1,6 @@
 name: Generate Daily Game
 
 on:
-  schedule:
-    # 7:30 AM America/New_York during EDT or 8:30AM
-    - cron: "30 12 * * *"
-
   workflow_dispatch:
     inputs:
       date:
