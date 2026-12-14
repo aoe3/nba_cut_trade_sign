@@ -4278,3 +4278,35 @@ h1 {
 .date-nav__day:disabled { background: transparent; color: #77839a; cursor: not-allowed; }
 .date-nav__day:hover:not(:disabled), .date-nav__day[aria-pressed="true"] { background: #42649b; border-color: #a2c5ff; }
 .date-nav__hint { margin-top: 10px; font-size: 0.75rem; color: #aab6cc; text-align: center; }
+
+
+/* Shared creator credit across all game modes. */
+#root {
+  display: flex;
+  flex-direction: column;
+}
+
+#root > .app-shell {
+  flex: 1 0 auto;
+  min-height: 0;
+}
+
+.site-footer {
+  flex-shrink: 0;
+  padding: 14px 18px 20px;
+  border-top: 1px solid rgba(143, 154, 178, 0.18);
+  text-align: center;
+  font-size: 0.8rem;
+  color: #8f9ab2;
+}
+
+.site-footer a {
+  color: #b9c5df;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.site-footer a:hover,
+.site-footer a:focus-visible {
+  color: #f5f7fb;
+}

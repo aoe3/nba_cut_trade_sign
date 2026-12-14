@@ -122,6 +122,16 @@ export default function App() {
   return (
     <>
       {selectedPage}
+      <footer className="site-footer">
+        Made by{" "}
+        <a
+          href="https://www.instagram.com/megadrewgong/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          @megadrewgong
+        </a>
+      </footer>
       <DesktopModeNoticeModal
         isOpen={isDesktopModeNoticeOpen}
         modeLabel={desktopModeNoticeLabel ?? "This mode"}
