@@ -1,1 +1,1 @@
-export const CURRENT_GAME_DATE = "2026-12-31";
+export const CURRENT_GAME_DATE = "2027-01-01";
